@@ -1,0 +1,624 @@
+.brand {
+  font-weight: 700;
+}
+
+.brand strong {
+  color: #fff;
+  font-weight: 700;
+}
+
+.brand-name {
+  color: var(--primary-color);
+}
+
+.hero-controls {
+  position: absolute;
+  z-index: 2;
+  bottom: 12px;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transform: translateX(-50%);
+}
+
+.hero-dots {
+  position: static;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  transform: none;
+}
+
+.hero-dots .hero-dot {
+  position: relative;
+  display: grid;
+  width: 24px;
+  height: 24px;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+
+.hero-dots .hero-dot::before {
+  width: 9px;
+  height: 9px;
+  border: 1px solid var(--primary-color);
+  border-radius: 50%;
+  content: "";
+}
+
+.hero-dots .hero-dot.active {
+  background: transparent;
+}
+
+.hero-dots .hero-dot.active::before {
+  background: var(--primary-color);
+}
+
+.hero-arrow {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 50%;
+  background: rgba(4, 11, 23, 0.4);
+  color: #fff;
+  cursor: pointer;
+}
+
+.hero-arrow:hover {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+.hero-arrow:focus-visible,
+.hero-dots .hero-dot:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.about-points {
+  display: grid;
+  gap: 8px;
+  padding: 0;
+  margin: 18px 0 24px;
+  list-style: none;
+}
+
+.about-points li {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  color: #d4dae1;
+  font-size: 11px;
+}
+
+.about-points li i {
+  flex: 0 0 15px;
+  margin-top: 3px;
+  color: var(--primary-color);
+}
+
+.aboutus-hero {
+  min-height: 290px;
+  display: grid;
+  align-items: end;
+  padding: 120px 0 42px;
+  background:
+    linear-gradient(90deg, rgba(4, 11, 23, 0.9), rgba(4, 11, 23, 0.48)),
+    url("../images/landTransport-thumb.png") center 48% / cover;
+}
+
+.aboutus-hero h1 {
+  max-width: 1000px;
+  margin: 0;
+  color: #fff;
+  font-size: clamp(32px, 5vw, 58px);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.aboutus-hero > .container > p:last-child {
+  max-width: 570px;
+  margin: 14px 0 0;
+  color: #d2dae2;
+  font-size: 12px;
+}
+
+.aboutus-overview {
+  padding: 66px 0 42px;
+}
+
+.aboutus-overview-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 34px;
+  align-items: center;
+}
+
+.aboutus-overview-copy h2 {
+  max-width: 500px;
+  margin: 0 0 20px;
+  font-size: clamp(22px, 2.5vw, 30px);
+  line-height: 1.3;
+}
+
+.aboutus-experience {
+  display: grid;
+  grid-template-columns: 104px minmax(0, 1fr);
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.experience-badge {
+  min-height: 104px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 10px;
+  background: var(--primary-color);
+  color: #fff;
+}
+
+.experience-badge strong {
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.experience-badge sup {
+  font-size: 18px;
+}
+
+.experience-badge span {
+  margin-top: 5px;
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+.aboutus-experience > p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.aboutus-highlights {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.aboutus-highlights > div {
+  min-height: 88px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 12px 18px;
+  background: #e7edf5;
+  color: #101b2c;
+}
+
+.aboutus-highlights span {
+  font-size: 13px;
+}
+
+.aboutus-highlights strong {
+  color: #101b2c;
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.aboutus-highlights > div:last-child span,
+.aboutus-highlights > div:last-child strong {
+  color: var(--primary-color);
+}
+
+.aboutus-image {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 5px;
+}
+
+.aboutus-image img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.aboutus-service-strip {
+  padding: 12px 0;
+  background: var(--primary-color);
+}
+
+.aboutus-service-strip .container {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  align-items: center;
+}
+
+.aboutus-service-strip span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  font-size: clamp(16px, 2.2vw, 24px);
+  white-space: nowrap;
+}
+
+.aboutus-service-strip i {
+  font-size: clamp(22px, 3vw, 34px);
+}
+
+.aboutus-features {
+  padding: 48px 0;
+}
+
+.aboutus-feature-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 42px;
+  align-items: center;
+}
+
+.aboutus-feature-grid .section-copy h2 {
+  margin: 0 0 10px;
+}
+
+.aboutus-feature-grid .section-copy > p:not(.eyebrow) {
+  max-width: 440px;
+}
+
+.aboutus-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 3px;
+}
+
+.aboutus-stats > div {
+  min-height: 100px;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  padding: 14px;
+  background: #e7edf5;
+  color: var(--primary-color);
+  text-align: center;
+  box-shadow: inset 0 0 10px rgba(7, 17, 31, 0.18);
+}
+
+.aboutus-stats strong {
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.aboutus-stats span {
+  margin-top: 3px;
+  color: #a76d49;
+  font-size: 9px;
+}
+
+.aboutus-services {
+  margin: 0 20px 56px;
+  padding: 34px 0;
+  background: #0d2a4a;
+}
+
+.aboutus-services .section-heading {
+  margin-bottom: 24px;
+}
+
+.aboutus-services .section-heading h2 {
+  margin: 0;
+}
+
+.aboutus-service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.aboutus-service-grid .service-card {
+  border-color: rgba(255, 101, 0, 0.45);
+}
+
+.aboutus-service-grid .service-card img {
+  height: 145px;
+  opacity: 0.88;
+}
+
+.aboutus-service-grid .service-card p {
+  min-height: 45px;
+}
+
+.contactus-hero {
+  background-image:
+    linear-gradient(90deg, rgba(4, 11, 23, 0.9), rgba(4, 11, 23, 0.48)),
+    url("../images/OceanFreight-thumb.png");
+  background-position: center 54%;
+}
+
+.contactus-section {
+  padding: 58px 0 76px;
+}
+
+.contactus-heading {
+  max-width: 650px;
+  margin-bottom: 30px;
+}
+
+.contactus-heading h2 {
+  margin: 0 0 8px;
+  font-size: clamp(24px, 3vw, 34px);
+}
+
+.contactus-heading > p:last-child {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.contactus-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
+  gap: 28px;
+  align-items: stretch;
+}
+
+.contactus-form,
+.contactus-details {
+  padding: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 5px;
+  background: #0b2038;
+}
+
+.contactus-form-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 14px;
+}
+
+.contactus-form label {
+  display: grid;
+  gap: 7px;
+  color: #e3e8ed;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.contactus-form input,
+.contactus-form select,
+.contactus-form textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid #314865;
+  border-radius: 3px;
+  outline: none;
+  background: #07182d;
+  color: #fff;
+  font: inherit;
+  font-size: 12px;
+}
+
+.contactus-form textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.contactus-form input::placeholder,
+.contactus-form textarea::placeholder {
+  color: #8896a5;
+}
+
+.contactus-form input:focus,
+.contactus-form select:focus,
+.contactus-form textarea:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 2px rgba(255, 101, 0, 0.15);
+}
+
+.contactus-message {
+  grid-column: 1 / -1;
+}
+
+.contactus-form-note {
+  margin: 15px 0;
+  color: var(--text-muted);
+  font-size: 10px;
+}
+
+.contactus-form .button i {
+  margin-left: 9px;
+}
+
+.contactus-details {
+  background: linear-gradient(145deg, #0d2a4a, #071a30);
+}
+
+.contactus-details h2 {
+  margin: 0 0 10px;
+  font-size: 21px;
+  line-height: 1.35;
+}
+
+.contactus-details-intro {
+  margin: 0 0 22px;
+  color: var(--text-muted);
+  font-size: 11px;
+}
+
+.contactus-detail {
+  display: flex;
+  gap: 13px;
+  align-items: flex-start;
+  padding: 14px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.contactus-detail-icon {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  place-items: center;
+  border-radius: 3px;
+  background: var(--primary-color);
+  color: #fff;
+}
+
+.contactus-detail h3 {
+  margin: 0 0 3px;
+  color: #fff;
+  font-size: 12px;
+}
+
+.contactus-detail address,
+.contactus-detail a {
+  margin: 0;
+  color: #bdc9d5;
+  font-size: 11px;
+  font-style: normal;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.contactus-detail a:hover {
+  color: var(--primary-color);
+}
+
+.contactus-hours {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 3px;
+  background: rgba(255, 101, 0, 0.1);
+  color: #d3dae1;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.contactus-hours > i {
+  color: var(--primary-color);
+  font-size: 17px;
+}
+
+.contactus-hours strong {
+  color: #fff;
+}
+
+@media (max-width: 900px) {
+  .aboutus-overview-grid,
+  .aboutus-feature-grid {
+    gap: 25px;
+  }
+
+  .aboutus-service-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .contactus-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .aboutus-hero {
+    min-height: 270px;
+    padding: 105px 0 32px;
+  }
+
+  .aboutus-overview {
+    padding: 40px 0 28px;
+  }
+
+  .aboutus-overview-grid,
+  .aboutus-feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .aboutus-experience {
+    grid-template-columns: 90px minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .experience-badge {
+    min-height: 96px;
+  }
+
+  .experience-badge strong {
+    font-size: 34px;
+  }
+
+  .aboutus-highlights > div {
+    min-height: 76px;
+    padding: 10px;
+  }
+
+  .aboutus-highlights span {
+    font-size: 11px;
+  }
+
+  .aboutus-highlights strong {
+    font-size: 25px;
+  }
+
+  .aboutus-service-strip .container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 8px;
+  }
+
+  .aboutus-service-strip span {
+    font-size: 16px;
+  }
+
+  .aboutus-features {
+    padding: 38px 0;
+  }
+
+  .aboutus-services {
+    margin: 0 10px 38px;
+    padding: 28px 0;
+  }
+
+  .aboutus-service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .aboutus-service-grid .service-card img {
+    height: 185px;
+  }
+
+  .contactus-section {
+    padding: 40px 0 50px;
+  }
+
+  .contactus-form,
+  .contactus-details {
+    padding: 20px 16px;
+  }
+
+  .contactus-form-fields {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .contactus-message {
+    grid-column: auto;
+  }
+}

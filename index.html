@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="theme-color" content="#06101f">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="DVK International Logistics provides dependable freight, warehousing, and supply chain solutions across the globe." />
+    <title>DVK International Logistics - Moving Your Business Forward. Globally.</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+        rel="stylesheet">
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>   
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/scss/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/scss/main.css">
+    <link rel="stylesheet" href="./assets/scss/pages.css">
+</head>
+
+<body>
+<header class="site-header">
+    <div class="container header-inner">
+        <a class="brand" href="#home" aria-label="DVK International Logistics home">
+            <span class="brand-mark">
+                <img src="./assets/images/DVK-logo.png" alt="DVK logo">
+            </span>
+            <span><span class="brand-name">DVK</span> <strong>International Logistics</strong></span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-label="Open menu"
+                aria-expanded="false" aria-controls="main-nav">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+            <a class="active" href="#home">Home</a>
+            <a href="./aboutus.html">About us</a>
+            <a href="./services.html">Services</a>
+            <a href="./contactus.html">Contact us</a>
+        </nav>
+
+        <a class="button button-outline header-quote" href="./contactus.html#contact-form">Get quote</a>
+    </div>
+</header>
+
+    <main>
+        <section class="hero" id="home" data-slide="0" role="region" aria-label="Featured logistics solutions" aria-roledescription="carousel">
+            <div class="hero-overlay"></div>
+            <div class="container hero-grid">
+                <div class="hero-carousel">
+                    <article class="hero-copy hero-slide" role="group" aria-roledescription="slide" aria-label="1 of 4">
+                        <p class="eyebrow">Connecting global trade</p>
+                        <h1>Modern logistics.<br><span>Transportation.</span></h1>
+                        <p class="hero-text">Well-managed logistics can provide a competitive edge with faster delivery, better service, and lower costs.</p>
+                        <div class="hero-actions">
+                            <a class="button button-primary" href="./services.html#road-transport">Explore road freight</a>
+                            <a class="button button-outline" href="./contactus.html#contact-form">Schedule pickup</a>
+                        </div>
+                    </article>
+                    <article class="hero-copy hero-slide" role="group" aria-roledescription="slide" aria-label="2 of 4" hidden>
+                        <p class="eyebrow">Time-critical shipping</p>
+                        <h1>Air freight.<br><span>On your schedule.</span></h1>
+                        <p class="hero-text">Move urgent and high-value cargo with dependable global air freight and shipment visibility.</p>
+                        <div class="hero-actions">
+                            <a class="button button-primary" href="./services.html#air-freight">Explore air freight</a>
+                            <a class="button button-outline" href="./contactus.html#contact-form">Request a quote</a>
+                        </div>
+                    </article>
+                    <article class="hero-copy hero-slide" role="group" aria-roledescription="slide" aria-label="3 of 4" hidden>
+                        <p class="eyebrow">Connected global trade</p>
+                        <h1>Ocean freight.<br><span>Worldwide reach.</span></h1>
+                        <p class="hero-text">Ship full and partial loads across global trade lanes with port coordination and clear milestones.</p>
+                        <div class="hero-actions">
+                            <a class="button button-primary" href="./services.html#ocean-freight">Explore ocean freight</a>
+                            <a class="button button-outline" href="./contactus.html#contact-form">Talk to our team</a>
+                        </div>
+                    </article>
+                    <article class="hero-copy hero-slide" role="group" aria-roledescription="slide" aria-label="4 of 4" hidden>
+                        <p class="eyebrow">Storage and distribution</p>
+                        <h1>Smarter warehousing.<br><span>Smoother delivery.</span></h1>
+                        <p class="hero-text">Keep inventory moving with secure storage, careful handling, and coordinated distribution.</p>
+                        <div class="hero-actions">
+                            <a class="button button-primary" href="./services.html#warehousing">Explore warehousing</a>
+                            <a class="button button-outline" href="./contactus.html#contact-form">Get in touch</a>
+                        </div>
+                    </article>
+                </div>
+                <form class="quote-card" id="contact">
+                    <h2>Get your free quote today</h2>
+                    <label><span class="visually-hidden">Name</span><input type="text" placeholder="Name"
+                            required></label>
+                    <label><span class="visually-hidden">Email</span><input type="email" placeholder="Email"
+                            required></label>
+                    <label><span class="visually-hidden">Phone</span><input type="tel" placeholder="Phone"
+                            required></label>
+                    <label><span class="visually-hidden">Select transport</span><select required>
+                            <option value="">Select transport</option>
+                            <option>Land freight</option>
+                            <option>Air freight</option>
+                            <option>Ocean freight</option>
+                        </select></label>
+                    <button class="button button-primary" type="submit">Get quote</button>
+                </form>
+            </div>
+            <div class="hero-controls" aria-label="Carousel controls">
+                <button class="hero-arrow" type="button" data-carousel-previous aria-label="Previous slide">
+                    <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                </button>
+                <div class="hero-dots" role="group" aria-label="Choose a slide">
+                    <button class="hero-dot active" type="button" aria-label="Show slide 1" aria-pressed="true"></button>
+                    <button class="hero-dot" type="button" aria-label="Show slide 2" aria-pressed="false"></button>
+                    <button class="hero-dot" type="button" aria-label="Show slide 3" aria-pressed="false"></button>
+                    <button class="hero-dot" type="button" aria-label="Show slide 4" aria-pressed="false"></button>
+                </div>
+                <button class="hero-arrow" type="button" data-carousel-next aria-label="Next slide">
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- <section class="about section-dark" id="about">
+            <div class="container split-grid">
+                <div class="section-copy">
+                    <p class="eyebrow">About us</p>
+                    <h2>Global logistics partner</h2>
+                    <p>DVK International Logistics is a leading provider of comprehensive supply chain solutions. We are
+                        dedicated to providing reliable, efficient, and cost-effective transportation services
+                        worldwide. Our commitment to excellence and customer satisfaction drives us to innovate and
+                        optimize every aspect of the logistics process.</p><a class="button button-outline"
+                        href="#services">Read more</a>
+                </div>
+                <div class="image-frame  aos-init aos-animate" data-aos="fade-right"><img
+                        src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1100&q=85"
+                        alt="Busy logistics warehouse with stacked freight"></div>
+            </div>
+        </section> -->
+        <section class="about section-dark" id="about">
+    <div class="container split-grid">
+
+        <div class="section-copy" data-aos="fade-right">
+            <p class="eyebrow">About us</p>
+            <h2>Global logistics partner</h2>
+            <p class="about-lead">
+                DVK International Logistics moves your cargo by air, sea and road, and handles the customs and warehousing around it. You deal with one team from pick-up to delivery.
+            </p>
+
+            <ul class="about-points">
+                <li><i class="fa-solid fa-circle-check"></i> Air, sea and road freight under one roof</li>
+                <li><i class="fa-solid fa-circle-check"></i> Customs paperwork handled for you</li>
+                <li><i class="fa-solid fa-circle-check"></i> Storage and last-mile delivery</li>
+                <li><i class="fa-solid fa-circle-check"></i> Special handling for heavy and oversized cargo</li>
+            </ul>
+
+            <a class="button button-outline" href="./aboutus.html">Read more</a>
+        </div>
+
+        <div class="image-frame" data-aos="fade-left">
+            <img src="./assets/images/busywarehouse.png"
+                 alt="Busy logistics warehouse with stacked freight"
+                 width="1100" height="825" loading="lazy">
+        </div>
+
+    </div>
+</section>
+
+<section class="services section-blue" id="services">
+    <div class="container">
+        <div class="section-heading">
+            <p class="eyebrow">Our services</p>
+            <h2>Logistics services</h2>
+        </div>
+        <div class="service-grid">
+
+            <a class="service-card" data-aos="fade-up" href="./services.html#air-freight">
+                <img src="./assets/images/AirFreight-thumb.png" alt="Cargo aircraft being loaded at an airport" loading="lazy">
+                <div class="service-body">
+                    <h3><i class="fa-solid fa-plane"></i> Air freight</h3>
+                    <p>Fastest transit times for urgent and high-value shipments, with strict security and tracking at every step.</p>
+                    <span class="service-link">Learn more <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </a>
+
+            <a class="service-card" data-aos="fade-up" data-aos-delay="100" href="./services.html#sea-freight">
+                <img src="./assets/images/seaTranportation.png" alt="Container ship at sea" loading="lazy">
+                <div class="service-body">
+                    <h3><i class="fa-solid fa-ship"></i> Sea freight</h3>
+                    <p>Low-cost shipping for large cargo, with full and part container loads and door-to-door coverage.</p>
+                    <span class="service-link">Learn more <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </a>
+
+            <a class="service-card" data-aos="fade-up" data-aos-delay="200" href="./services.html#road-transportation">
+                <img src="./assets/images/landTransport-thumb.png" alt="Truck driving on a highway" loading="lazy">
+                <div class="service-body">
+                    <h3><i class="fa-solid fa-truck-fast"></i> Road transportation</h3>
+                    <p>Reliable trucking for full and part loads, with flexible pick-up and delivery across regions and borders.</p>
+                    <span class="service-link">Learn more <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </a>
+
+            <a class="service-card" data-aos="fade-up" href="./services.html#customs-brokerage">
+                <img src="./assets/images/customs.png" alt="Customs officer checking shipping documents" loading="lazy">
+                <div class="service-body">
+                    <h3><i class="fa-solid fa-file-invoice"></i> Customs brokerage</h3>
+                    <p>We handle import and export paperwork, duties and compliance so your cargo clears customs without delays.</p>
+                    <span class="service-link">Learn more <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </a>
+
+            <a class="service-card" data-aos="fade-up" data-aos-delay="100" href="./services.html#3pl-warehousing">
+                <img src="./assets/images/Warehousing-thumb.png" alt="Warehouse aisle with shelving and inventory" loading="lazy">
+                <div class="service-body">
+                    <h3><i class="fa-solid fa-warehouse"></i> 3PL warehousing &amp; distribution</h3>
+                    <p>Secure storage, inventory control, packing and last-mile distribution, so you don't need your own warehouse.</p>
+                    <span class="service-link">Learn more <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </a>
+
+            <a class="service-card" data-aos="fade-up" data-aos-delay="200" href="./services.html#project-cargo">
+                <img src="./assets/images/oversizeCargo.png" alt="Crane lifting oversized industrial cargo" loading="lazy">
+                <div class="service-body">
+                    <h3><i class="fa-solid fa-boxes-stacked"></i> Project &amp; special cargo</h3>
+                    <p>Planning and movement of oversized, heavy or sensitive cargo, including route surveys, permits and lifting.</p>
+                    <span class="service-link">Learn more <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </a>
+
+        </div>
+    </div>
+</section>
+
+        <section class="features section-dark">
+            <div class="container feature-grid">
+                <div class="section-copy">
+                    <p class="eyebrow">Features</p>
+                    <h2>Why choose us</h2>
+                    <p>We provide unparalleled logistics expertise, ensuring your cargo reaches its destination
+                        efficiently and safely.</p>
+                    <ul class="check-list">
+                        <li>24/7 support and tracking</li>
+                        <li>Global network coverage</li>
+                        <li>Transparent pricing</li>
+                        <li>Customized solutions</li>
+                    </ul>
+                </div>
+                <div class="stats-grid">
+                    <div><strong>15+</strong><span>Years experience</span></div>
+                    <div><strong>50k+</strong><span>Shipments delivered</span></div>
+                    <div><strong>120</strong><span>Countries covered</span></div>
+                    <div><strong>99%</strong><span>Client satisfaction</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="process section-blue">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">How it works</p>
+                    <h2>Simple shipping process</h2>
+                </div>
+                <div class="process-grid">
+                    <article class=" aos-animate" data-aos="fade-right"><b>1</b>
+                        <h3>Get quote</h3>
+                        <p>Provide shipment details for an instant estimate.</p>
+                    </article>
+                    <article class=" aos-animate" data-aos="fade-right"><b>2</b>
+                        <h3>Book shipment</h3>
+                        <p>Confirm details and schedule pickup.</p>
+                    </article>
+                    <article class=" aos-animate" data-aos="fade-left"><b>3</b>
+                        <h3>Track cargo</h3>
+                        <p>Monitor progress in real time.</p>
+                    </article>
+                    <article class=" aos-animate" data-aos="fade-left"><b>4</b>
+                        <h3>Safe delivery</h3>
+                        <p>Goods arrive securely at destination.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials section-dark">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Testimonials</p>
+                    <h2>Hear from customers</h2>
+                </div>
+                <div class="testimonial-grid">
+                    <blockquote><span class="stars">★★★★★</span>
+                        <p>“DVK made our international expansion seamless. Their team handled complex customs clearances
+                            effortlessly.”</p><cite>Sarah J., Operations Director</cite>
+                    </blockquote>
+                    <blockquote><span class="stars">★★★★★</span>
+                        <p>“Reliable and fast. The tracking system gives me peace of mind knowing exactly where my
+                            shipments are.”</p><cite>Mark T., Supply Chain Manager</cite>
+                    </blockquote>
+                    <blockquote><span class="stars">★★★★★</span>
+                        <p>“Their warehousing solutions optimized our inventory flow perfectly. Highly recommend their
+                            services.”</p><cite>Elena R., E-commerce Owner</cite>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq section-blue">
+            <div class="container narrow">
+                <div class="section-heading">
+                    <p class="eyebrow">Support</p>
+                    <h2>FAQs</h2>
+                </div>
+                <details>
+                    <summary>How can I track my shipment?</summary>
+                    <p>Use your tracking number in our cargo tracking portal or contact our support team.</p>
+                </details>
+                <details>
+                    <summary>What areas do you service?</summary>
+                    <p>We coordinate land, air, and ocean freight across 120 countries.</p>
+                </details>
+                <details>
+                    <summary>Do you handle customs clearance?</summary>
+                    <p>Yes. Our specialists manage documentation and customs clearance for international shipments.</p>
+                </details>
+            </div>
+        </section>
+
+        <section class="operations section-dark" id="tracking">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Operational excellence</p>
+                    <h2>Visibility at every mile</h2>
+                    <p>Real-time status updates are provided for all domestic and international air, ocean, and land
+                        freight.</p>
+                </div>
+                <div class="operation-grid">
+                    <article class="tracking-card">
+                        <div class="card-title"><strong>CONTAINER #DVK-8021-X</strong><span>In transit</span></div>
+                        <p>Express cargo route • Ocean fleet</p>
+                        <div class="route"><span>Mumbai, India</span><span>Rotterdam, NL</span></div>
+                        <div class="progress"><span></span></div><small>Dep: Aug 12 <em>Est: Sep 02</em></small>
+                    </article>
+                    <article class="efficiency-card">
+                        <p class="eyebrow">Global efficiency</p><strong>99.4%</strong>
+                        <p>On-time delivery rate (quarter average)</p><span class="trend">↗ Increased by 0.6% vs
+                            previous year</span>
+                    </article>
+                    <article class="alert-card">
+                        <h3><i class="fa-solid fa-triangle-exclamation"></i> Duty clearance alert</h3>
+                        <p>Customs clearances are pending approval at Rotterdam Terminal 4. Action is required within 48
+                            hours to prevent delays.</p><button class="button button-primary">Clear
+                            customs</button><button class="button button-outline">Details</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div><a class="brand" href="./index.html#home"><span class="brand-mark">
+                <!-- <i  class="fa-solid fa-globe"></i> -->
+                <img src="./assets/images/DVK-logo.png" alt="DVK International Logistics"></span><span><span class="brand-name">DVK</span> <strong>International Logistics</strong></span></a>
+                <p>123 Main Street, Suite 200<br>City, Country<br>State, State Name</p>
+                <p class="copyright">© 2024 DVK International Logistics. All rights reserved.</p>
+            </div>
+            <div>
+                <p class="footer-label">Services</p><a href="./services.html#ocean-freight">Ocean freight</a><a
+                    href="./services.html#air-freight">Air freight</a><a href="./services.html#road-transport">Land
+                    freight</a><a href="./services.html#warehousing">Warehousing</a>
+            </div>
+            <div>
+                <p class="footer-label">Company</p><a href="./aboutus.html">About us</a><a href="./aboutus.html#about">Global network</a><a
+                    href="./aboutus.html#about">Terms of service</a><a href="./aboutus.html#about">Privacy policy</a>
+            </div>
+            <div>
+                <p class="footer-label">Contact</p><a href="tel:+96426563364"><i class="fa-solid fa-phone"></i>
+                    +964-2656-3364</a><a href="mailto:support@dvkint.com"><i class="fa-solid fa-envelope"></i>
+                    support@dvkint.com</a>
+            </div>
+        </div>
+    </footer>
+    <script src="./assets/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/jquery-3.7.1.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      if (window.AOS) AOS.init();
+
+      const toggle = document.querySelector('.nav-toggle');
+      const nav = document.querySelector('.main-nav');
+
+      if (toggle && nav) {
+        const closeMenu = () => {
+          nav.classList.remove('open');
+          toggle.setAttribute('aria-expanded', 'false');
+          toggle.setAttribute('aria-label', 'Open menu');
+          toggle.innerHTML = '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
+        };
+
+        toggle.addEventListener('click', () => {
+          const open = nav.classList.toggle('open');
+          toggle.setAttribute('aria-expanded', String(open));
+          toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+          toggle.innerHTML = `<i class="fa-solid fa-${open ? 'xmark' : 'bars'}" aria-hidden="true"></i>`;
+        });
+
+        nav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+      }
+
+      const quoteCard = document.querySelector('.quote-card');
+      if (quoteCard) {
+        quoteCard.addEventListener('submit', function (event) {
+            event.preventDefault();
+            this.querySelector('button').textContent = 'Request received';
+        });
+      }
+
+      const carousel = document.querySelector('.hero');
+      const slides = [...document.querySelectorAll('.hero-slide')];
+      const slideButtons = [...document.querySelectorAll('.hero-dot')];
+      const previousButton = document.querySelector('[data-carousel-previous]');
+      const nextButton = document.querySelector('[data-carousel-next]');
+
+      if (carousel && slides.length === 4 && slideButtons.length === slides.length) {
+        let currentSlide = 0;
+        let slideTimer;
+        const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        const showSlide = index => {
+          currentSlide = (index + slides.length) % slides.length;
+          carousel.dataset.slide = String(currentSlide);
+          slides.forEach((slide, slideIndex) => {
+            slide.hidden = slideIndex !== currentSlide;
+            slide.setAttribute('aria-label', `${slideIndex + 1} of ${slides.length}`);
+          });
+          slideButtons.forEach((button, buttonIndex) => {
+            const active = buttonIndex === currentSlide;
+            button.classList.toggle('active', active);
+            button.setAttribute('aria-pressed', String(active));
+          });
+        };
+
+        const stopAutoPlay = () => window.clearInterval(slideTimer);
+        const startAutoPlay = () => {
+          stopAutoPlay();
+          if (prefersReducedMotion || document.hidden || carousel.matches(':hover') || carousel.contains(document.activeElement)) return;
+          slideTimer = window.setInterval(() => showSlide(currentSlide + 1), 6000);
+        };
+
+        slideButtons.forEach((button, index) => {
+          button.addEventListener('click', () => {
+            showSlide(index);
+            startAutoPlay();
+          });
+        });
+        previousButton.addEventListener('click', () => {
+          showSlide(currentSlide - 1);
+          startAutoPlay();
+        });
+        nextButton.addEventListener('click', () => {
+          showSlide(currentSlide + 1);
+          startAutoPlay();
+        });
+        carousel.addEventListener('mouseenter', stopAutoPlay);
+        carousel.addEventListener('mouseleave', startAutoPlay);
+        carousel.addEventListener('focusin', stopAutoPlay);
+        carousel.addEventListener('focusout', event => {
+          if (!carousel.contains(event.relatedTarget)) startAutoPlay();
+        });
+        document.addEventListener('visibilitychange', () => {
+          if (document.hidden) stopAutoPlay();
+          else startAutoPlay();
+        });
+        showSlide(0);
+        startAutoPlay();
+      }
+
+      if (nav && 'IntersectionObserver' in window) {
+        const links = {};
+        nav.querySelectorAll('a[href^="#"]').forEach(link => {
+          links[link.getAttribute('href').slice(1)] = link;
+        });
+        const spy = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            nav.querySelectorAll('a').forEach(link => link.classList.remove('active'));
+            if (links[entry.target.id]) links[entry.target.id].classList.add('active');
+          });
+        }, { rootMargin: '-40% 0px -55% 0px' });
+        ['home', 'about', 'services', 'site-contact'].forEach(id => {
+          const section = document.getElementById(id);
+          if (section) spy.observe(section);
+        });
+      }
+    </script>
+</body>
+
+</html>
