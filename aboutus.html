@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Learn about DVK International, our global logistics solutions, experience, and commitment to dependable freight.">
     <title>About Us | DVK International Logistics</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,10 +16,19 @@
     <link rel="stylesheet" href="./assets/scss/pages.css">
   </head>
   <body>
+    <div class="page-loader" id="page-loader" role="status" aria-label="Loading DVK International Logistics">
+      <div class="page-loader-content">
+        <div class="page-loader-mark">
+          <img src="./assets/images/DVK-Logo-trans.png" alt="">
+          <span class="page-loader-spinner" aria-hidden="true"></span>
+        </div>
+        <p class="page-loader-text">Loading</p>
+      </div>
+    </div>
     <header class="site-header">
       <div class="container header-inner">
         <a class="brand" href="./index.html#home" aria-label="DVK International home">
-          <span class="brand-mark"><img src="./assets/images/DVK-logo.png" alt=""></span>
+          <span class="brand-mark"><img src="./assets/images/DVK-Logo-trans.png" alt=""></span>
           <span><span class="brand-name">DVK</span> <strong>International Logistics Pvt Ltd.</strong></span>
         </a>
         <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
@@ -59,8 +68,7 @@
             </div>
           </div>
           <figure class="aboutus-image">
-            <!-- <img src="./assets/images/aboutusIndexPage.jpg" alt="A busy global logistics warehouse with freight ready for distribution" width="100%" > -->
-                     <div class="image-frame" data-aos="fade-left">
+            <div class="image-frame" data-aos="fade-left">
             <img src="./assets/images/aboutusIndexPage.png"
                  alt="Busy logistics warehouse with stacked freight"
                  width="1300" height="1025" loading="lazy">
@@ -117,56 +125,56 @@ We aspire to expand our global network, embrace innovation, and deliver competit
             <h2>Logistics services</h2>
           </div>
           <div class="aboutus-service-grid">
-            <a class="service-card" href="./services.html#road-transport">
+            <a class="service-card" data-aos="fade-up" data-aos-delay="0" href="./services.html#road-transport">
               <img src="./assets/images/OceanFreight-thumb.png" alt="Road freight truck traveling through mountain terrain" loading="lazy">
               <div>
                 <h3><i class="fa-solid fa-ship" aria-hidden="true"></i> Sea Freight</h3>
                 <p>We provide FCL and LCL sea freight solutions for both import and export shipments, ensuring efficient cargo handling, seamless coordination, cost-effective international transportation.</p>
               </div>
             </a>
-            <a class="service-card" href="./services.html#air-freight">
+            <a class="service-card" data-aos="fade-up" data-aos-delay="80" href="./services.html#air-freight">
               <img src="./assets/images/AirFreight-thumb.png" alt="Freight aircraft at an airport" loading="lazy">
               <div>
                 <h3><i class="fa-solid fa-plane" aria-hidden="true"></i> Air freight</h3>
                 <p>For time-sensitive and high-value shipments, our air freight services deliver fast, secure, and reliable international transportation, with a strong focus on timely delivery, operational efficiency and complete shipment visiblity.</p>
               </div>
             </a>
-            <a class="service-card" href="./services.html#ocean-freight">
+            <a class="service-card" data-aos="fade-up" data-aos-delay="160" href="./services.html#ocean-freight">
               <img src="./assets/images/fcl-thumb.jpg" alt="Container ship carrying freight across the ocean" loading="lazy">
               <div>
                 <h3><i class="fa-solid fa-dolly"></i> FCL – Full Container Load</h3>
                 <p>We provide reliable Full Container Load (FCL) shipping solutions for international cargo movements. Our services are tailored to meet your shipment volume, destination, transit schedule, and specific business requirements, ensuring efficient and seamless global transportation.</p>
               </div>
             </a>
-            <a class="service-card" href="./services.html#warehousing">
+            <a class="service-card" data-aos="fade-up" data-aos-delay="240" href="./services.html#warehousing">
               <img src="./assets/images/lcl-thumb.jpg" alt="Organized warehouse shelving and inventory" loading="lazy">
               <div>
                 <h3><i class="fa-solid fa-truck-ramp-box"></i> LCL – Less Container Load</h3>
                 <p>Our Less than Container Load (LCL) services offer flexible and cost-effective shipping solutions for smaller cargo volumes that do not require a full container. We consolidate shipments to provide reliable, efficient, and seamless international transportation while optimizing your shipping costs.</p>
               </div>
             </a>
-            <a class="service-card" href="./services.html#warehousing">
+            <a class="service-card" data-aos="fade-up" data-aos-delay="0" href="./services.html#warehousing">
               <img src="./assets/images/LandFreight-thumb.png" alt="Container ship carrying freight across the ocean" loading="lazy">
               <div>
                 <h3><i class="fa-solid fa-truck-fast" aria-hidden="true"></i> Import & Export Logistics</h3>
                 <p>From shipment planning and documentation to freight coordination and final delivery, we provide end-to-end logistics support to ensure the smooth and efficient movement of goods across international markets. Our team coordinates every stage of the shipping process with a focus on reliability, transparency and timely delivery.</p>
               </div>
             </a>
-            <a class="service-card" href="./services.html#warehousing">
+            <a class="service-card" data-aos="fade-up" data-aos-delay="80" href="./services.html#warehousing">
               <img src="./assets/images/customs.png" alt="Organized warehouse shelving and inventory" loading="lazy">
               <div>
                 <h3><i class="fa-solid fa-clipboard-check"></i> Customs Clearance</h3>
                 <p>We coordinate customs clearance procedures through qualified professionals, ensuring accurate documentation and compliance with applicable customs regulations. Our approach helps simplify clearance processes, minimize delays and facilitate the smooth movement of shipments across international borders.</p>
               </div>
             </a>
-            <a class="service-card" href="./services.html#warehousing">
+            <a class="service-card" data-aos="fade-up" data-aos-delay="160" href="./services.html#warehousing">
               <img src="./assets/images/dtd-thumb.jpg" alt="Organized warehouse shelving and inventory" loading="lazy">
               <div>
                 <h3><i class="fa-solid fa-people-carry-box"></i> Door-to-Door Logistics</h3>
                 <p>We provide seamless door-to-door logistics solutions, managing every stage of transportation from the supplier’s premises to the final delivery destination. Our end-to-end services ensure efficient coordination, reliable handling, and hassle-free delivery worldwide.</p>
               </div>
             </a>
-            <a class="service-card" href="./services.html#warehousing">
+            <a class="service-card" data-aos="fade-up" data-aos-delay="240" href="./services.html#warehousing">
               <img src="./assets/images/oversizeCargo.png" alt="Organized warehouse shelving and inventory" loading="lazy">
               <div>
                 <h3><i class="fa-solid fa-boxes-stacked"></i> Project & Special Cargo</h3>
@@ -218,32 +226,32 @@ We aspire to expand our global network, embrace innovation, and deliver competit
             <p class="eyebrow">WHY CHOOSE DVK INTERNATIONAL LOGISTICS</p>
             <h2>Built around your business</h2>
             <div class="aboutus-choose-grid">
-              <article class="aboutus-choose-card">
+              <article class="aboutus-choose-card" data-aos="fade-up" data-aos-delay="0">
                 <i class="fa-solid fa-globe" aria-hidden="true"></i>
                 <h3>Global connectivity</h3>
                 <p>Our trusted logistics partners connect shipments across multiple origins and destinations.</p>
               </article>
-              <article class="aboutus-choose-card">
+              <article class="aboutus-choose-card" data-aos="fade-up" data-aos-delay="80">
                 <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
                 <h3>Cost-effective solutions</h3>
                 <p>We balance cost, transit time, service quality, and reliability for your logistics needs.</p>
               </article>
-              <article class="aboutus-choose-card">
+              <article class="aboutus-choose-card" data-aos="fade-up" data-aos-delay="160">
                 <i class="fa-solid fa-headset" aria-hidden="true"></i>
                 <h3>Personalized service</h3>
                 <p>Responsive, dedicated support and tailored solutions for your shipping requirements.</p>
               </article>
-              <article class="aboutus-choose-card">
+              <article class="aboutus-choose-card" data-aos="fade-up" data-aos-delay="80">
                 <i class="fa-solid fa-route" aria-hidden="true"></i>
                 <h3>End-to-end management</h3>
                 <p>We coordinate each stage, from shipment planning through final delivery.</p>
               </article>
-              <article class="aboutus-choose-card">
+              <article class="aboutus-choose-card" data-aos="fade-up" data-aos-delay="160">
                 <i class="fa-solid fa-location-crosshairs" aria-hidden="true"></i>
                 <h3>Shipment visibility</h3>
                 <p>Timely communication and shipment updates keep you informed about your cargo.</p>
               </article>
-              <article class="aboutus-choose-card">
+              <article class="aboutus-choose-card" data-aos="fade-up" data-aos-delay="240">
                 <i class="fa-solid fa-handshake" aria-hidden="true"></i>
                 <h3>Long-term partnership</h3>
                 <p>We aim to be a dependable logistics partner as your business grows.</p>
@@ -257,31 +265,43 @@ We aspire to expand our global network, embrace innovation, and deliver competit
     <footer class="site-footer">
       <div class="container footer-grid">
         <div>
-          <a class="brand" href="./index.html#home"><span class="brand-mark"><img src="./assets/images/DVK-logo.png" alt=""></span><span><span class="brand-name">DVK</span> <strong>International Logistics</strong></span></a>
-          <p>123 Main Street, Suite 200<br>City, Country<br>State, State Name</p>
-          <p class="copyright">© 2024 DVK International Logistics. All rights reserved.</p>
+          <a class="brand" href="./index.html#home"><span class="brand-mark"><img src="./assets/images/DVK-Logo-trans.png" alt=""></span><span><span class="brand-name">DVK</span> <strong>International Logistics</strong></span></a>
+          <p>DVK International Logistics Pvt. Ltd.<br>Arihant Sharan B-305, Sector 20, Plot No.08,<br>Near Tithee Banquet, Roadpali, Kalamboli,<br>Panvel, Navi Mumbai, Maharashtra<br>410218 India,</p>
+          <p class="copyright">© 2027 DVK International Logistics. All rights reserved.</p>
         </div>
         <div>
           <p class="footer-label">Services</p>
-          <a href="./services.html#ocean-freight">Ocean freight</a>
+          <a href="./services.html#road-transport">Road transportation</a>
           <a href="./services.html#air-freight">Air freight</a>
-          <a href="./services.html#road-transport">Land freight</a>
-          <a href="./services.html#warehousing">Warehousing</a>
+          <a href="./services.html#cargo-transport">Cargo transportation</a>
+          <a href="./services.html#ocean-freight">Ocean freight</a>
+          <a href="./services.html#rail-freight">Rail freight</a>
+          <a href="./services.html#warehousing">Warehousing &amp; distribution</a>
+          <a href="./services.html#courier">International courier services</a>
         </div>
         <div>
           <p class="footer-label">Company</p>
+          <a href="./index.html#home">Home</a>
           <a href="./aboutus.html">About us</a>
-          <a href="./aboutus.html#about">Global network</a>
-          <a href="./aboutus.html#about">Terms of service</a>
-          <a href="./aboutus.html#about">Privacy policy</a>
+          <a href="./services.html">Services</a>
+          <a href="./contactus.html">Contact</a>
         </div>
         <div>
           <p class="footer-label">Contact</p>
           <a href="tel:+96426563364"><i class="fa-solid fa-phone"></i> +964-2656-3364</a>
+          <a class="footer-whatsapp" href="https://wa.me/917738691866" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp: +91 77386 91866</a>
           <a href="mailto:info.bom@dvklogistics.com"><i class="fa-solid fa-envelope"></i> info.bom@dvklogistics.com</a>
+          <div class="footer-social" role="group" aria-label="Social media">
+            <span class="footer-social-icon" role="img" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></span>
+            <span class="footer-social-icon" role="img" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></span>
+            <span class="footer-social-icon" role="img" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></span>
+          </div>
         </div>
       </div>
     </footer>
+    <button class="scroll-to-top" type="button" aria-label="Scroll to top" title="Scroll to top">
+      <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+    </button>
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
@@ -307,6 +327,18 @@ We aspire to expand our global network, embrace innovation, and deliver competit
 
         mainNav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
       }
+
+      const scrollToTop = document.querySelector('.scroll-to-top');
+      const updateScrollToTop = () => {
+        scrollToTop.classList.toggle('visible', window.scrollY > 300);
+      };
+
+      window.addEventListener('scroll', updateScrollToTop, { passive: true });
+      updateScrollToTop();
+      scrollToTop.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
     </script>
+    <script src="./assets/js/page-loader.js"></script>
   </body>
 </html>

@@ -8,7 +8,7 @@
     <meta name="description"
         content="DVK International Logistics provides dependable freight, warehousing, and supply chain solutions across the globe." />
     <title>DVK International Logistics - Moving Your Business Forward. Globally.</title>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -22,11 +22,20 @@
 </head>
 
 <body>
+    <div class="page-loader" id="page-loader" role="status" aria-label="Loading DVK International Logistics">
+        <div class="page-loader-content">
+            <div class="page-loader-mark">
+                <img src="./assets/images/DVK-Logo-trans.png" alt="">
+                <span class="page-loader-spinner" aria-hidden="true"></span>
+            </div>
+            <p class="page-loader-text">Loading</p>
+        </div>
+    </div>
 <header class="site-header">
     <div class="container header-inner">
         <a class="brand" href="#home" aria-label="DVK International Logistics home">
             <span class="brand-mark">
-                <img src="./assets/images/DVK-logo.png" alt="DVK logo">
+                <img src="./assets/images/DVK-Logo-trans.png" alt="">
             </span>
             <span><span class="brand-name">DVK</span> <strong>International Logistics Pvt Ltd.</strong></span>
         </a>
@@ -136,7 +145,7 @@
                         href="#services">Read more</a>
                 </div>
                 <div class="image-frame  aos-init aos-animate" data-aos="fade-right"><img
-                        src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1100&q=85"
+                        src="./assets/images/aboutusIndexPage.png"
                         alt="Busy logistics warehouse with stacked freight"></div>
             </div>
         </section> -->
@@ -374,23 +383,37 @@ DVK International Logistics provides reliable and cost-effective international c
         <div class="container footer-grid">
             <div><a class="brand" href="./index.html#home"><span class="brand-mark">
                 <!-- <i  class="fa-solid fa-globe"></i> -->
-                <img src="./assets/images/DVK-logo.png" alt="DVK International Logistics"></span><span><span class="brand-name">DVK</span> <strong>International Logistics</strong></span></a>
-                <p>123 Main Street, Suite 200<br>City, Country<br>State, State Name</p>
-                <p class="copyright">© 2024 DVK International Logistics. All rights reserved.</p>
+                <img src="./assets/images/DVK-Logo-trans.png" alt=""></span><span><span class="brand-name">DVK</span> <strong>International Logistics</strong></span></a>
+                <p>DVK International Logistics Pvt. Ltd.<br>Arihant Sharan B-305, Sector 20, Plot No.08,<br>Near Tithee Banquet, Roadpali, Kalamboli,<br>Panvel, Navi Mumbai, Maharashtra<br>410218 India,</p>
+                <p class="copyright">© 2027 DVK International Logistics. All rights reserved.</p>
             </div>
             <div>
-                <p class="footer-label">Services</p><a href="./services.html#ocean-freight">Ocean freight</a><a
-                    href="./services.html#air-freight">Air freight</a><a href="./services.html#road-transport">Land
-                    freight</a><a href="./services.html#warehousing">Warehousing</a>
+                <p class="footer-label">Services</p>
+                <a href="./services.html#road-transport">Road transportation</a>
+                <a href="./services.html#air-freight">Air freight</a>
+                <a href="./services.html#cargo-transport">Cargo transportation</a>
+                <a href="./services.html#ocean-freight">Ocean freight</a>
+                <a href="./services.html#rail-freight">Rail freight</a>
+                <a href="./services.html#warehousing">Warehousing &amp; distribution</a>
+                <a href="./services.html#courier">International courier services</a>
             </div>
             <div>
-                <p class="footer-label">Company</p><a href="./aboutus.html">About us</a><a href="./aboutus.html#about">Global network</a><a
-                    href="./aboutus.html#about">Terms of service</a><a href="./aboutus.html#about">Privacy policy</a>
+                <p class="footer-label">Company</p>
+                <a href="./index.html#home">Home</a>
+                <a href="./aboutus.html">About us</a>
+                <a href="./services.html">Services</a>
+                <a href="./contactus.html">Contact</a>
             </div>
             <div>
                 <p class="footer-label">Contact</p><a href="tel:+96426563364"><i class="fa-solid fa-phone"></i>
-                    +964-2656-3364</a><a href="mailto:support@dvkint.com"><i class="fa-solid fa-envelope"></i>
-                    support@dvkint.com</a>
+                    +964-2656-3364</a><a class="footer-whatsapp" href="https://wa.me/917738691866" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                    WhatsApp: +91 77386 91866</a><a href="mailto:info.bom@dvklogistics.com"><i class="fa-solid fa-envelope"></i>
+                    info.bom@dvklogistics.com</a>
+                <div class="footer-social" role="group" aria-label="Social media">
+                    <span class="footer-social-icon" role="img" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></span>
+                    <span class="footer-social-icon" role="img" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></span>
+                    <span class="footer-social-icon" role="img" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></span>
+                </div>
             </div>
         </div>
     </footer>
@@ -500,6 +523,7 @@ DVK International Logistics provides reliable and cost-effective international c
         });
       }
     </script>
+    <script src="./assets/js/page-loader.js"></script>
 </body>
 
 </html>
