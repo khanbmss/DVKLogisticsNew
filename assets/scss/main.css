@@ -5,7 +5,7 @@
   display: grid;
   align-items: end;
   padding: 120px 0 52px;
-  background: linear-gradient(90deg, rgba(4, 11, 23, 0.92), rgba(4, 11, 23, 0.45)), url("../images/LandFreight-thumb.png") center/cover;
+  background: linear-gradient(90deg, rgba(4, 11, 23, 0.92), rgba(4, 11, 23, 0.45)), url("../images/landTransport-thumb.png") center/cover;
 }
 
 .breadcrumb {
@@ -117,7 +117,7 @@
 
 .service-detail-image {
   width: 100%;
-  height: 360px;
+  height: clamp(220px, 24vw, 300px);
   -o-object-fit: cover;
      object-fit: cover;
 }
@@ -337,8 +337,33 @@
 
 @media (max-width: 560px) {
   .service-sidebar {
+    display: contents;
     position: static !important;
     width: auto;
+  }
+  .service-menu {
+    position: sticky;
+    z-index: 12;
+    top: 64px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    overflow-x: auto;
+    padding: 8px;
+    white-space: nowrap;
+  }
+  .service-menu h2 {
+    flex: 0 0 auto;
+    grid-column: auto;
+    margin: 0 4px 0 0;
+  }
+  .service-menu a {
+    flex: 0 0 auto;
+    min-height: 40px;
+    align-items: center;
+  }
+  .service-detail {
+    scroll-margin-top: 132px;
   }
 }
 :root {
@@ -571,13 +596,18 @@ img {
 
 .brand-mark {
   display: grid;
-  width: 32px;
-  height: 32px;
+  width: clamp(40px, 3.8vw, 46px);
+  height: clamp(40px, 3.8vw, 46px);
   place-items: center;
   border-radius: 50%;
   color: var(--secondary-color);
   background: var(--white-color);
   font-size: 16px;
+}
+.brand-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 .main-nav {
@@ -817,7 +847,8 @@ img {
 
 .image-frame img {
   width: 100%;
-  height: 280px;
+  /*changed height for new image*/
+  height: 400px;
   -o-object-fit: cover;
      object-fit: cover;
 }
@@ -1183,6 +1214,10 @@ img {
 .footer-grid .brand {
   color: #fff;
 }
+.footer-grid .brand-mark {
+  width: clamp(52px, 5vw, 60px);
+  height: clamp(52px, 5vw, 60px);
+}
 
 .footer-grid a {
   display: block;
@@ -1267,9 +1302,7 @@ img {
     display: none;
   }
   .header-quote {
-    margin-left: auto;
-    min-height: 30px;
-    padding: 0 10px;
+    display: none;
   }
   .hero {
     min-height: 760px;
