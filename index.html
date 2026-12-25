@@ -89,20 +89,22 @@
                         </div>
                     </article>
                 </div>
-                <form class="quote-card" id="contact">
+                <form class="quote-card" id="contact" action="./send-mail.php" method="post" data-mail-form>
+                    <input type="hidden" name="form_type" value="quote">
                     <h2>Get your free quote today</h2>
-                    <label><span class="visually-hidden">Name</span><input type="text" placeholder="Name"
+                    <label><span class="visually-hidden">Name</span><input type="text" name="name" maxlength="120" autocomplete="name" placeholder="Name"
                             required></label>
-                    <label><span class="visually-hidden">Email</span><input type="email" placeholder="Email"
+                    <label><span class="visually-hidden">Email</span><input type="email" name="email" maxlength="254" autocomplete="email" placeholder="Email"
                             required></label>
-                    <label><span class="visually-hidden">Phone</span><input type="tel" placeholder="Phone"
+                    <label><span class="visually-hidden">Phone</span><input type="tel" name="phone" maxlength="40" autocomplete="tel" placeholder="Phone"
                             required></label>
-                    <label><span class="visually-hidden">Select transport</span><select required>
+                    <label><span class="visually-hidden">Select transport</span><select name="service" required>
                             <option value="">Select transport</option>
-                            <option>Road freight</option>
-                            <option>Air freight</option>
-                            <option>Ocean freight</option>
+                            <option value="Road freight">Road freight</option>
+                            <option value="Air freight">Air freight</option>
+                            <option value="Ocean freight">Ocean freight</option>
                         </select></label>
+                    <p class="form-feedback" data-form-status aria-live="polite"></p>
                     <button class="button button-primary" type="submit">Get quote</button>
                 </form>
             </div>
@@ -395,6 +397,7 @@ DVK International Logistics provides reliable and cost-effective international c
     <script src="./assets/js/bootstrap.bundle.min.js"></script>
     <script src="./assets/js/jquery-3.7.1.min.js"></script>
 <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./assets/js/form-status.js"></script>
     <script>
       if (window.AOS) AOS.init();
 
@@ -417,14 +420,6 @@ DVK International Logistics provides reliable and cost-effective international c
         });
 
         nav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
-      }
-
-      const quoteCard = document.querySelector('.quote-card');
-      if (quoteCard) {
-        quoteCard.addEventListener('submit', function (event) {
-            event.preventDefault();
-            this.querySelector('button').textContent = 'Request received';
-        });
       }
 
       const carousel = document.querySelector('.hero');
@@ -456,7 +451,7 @@ DVK International Logistics provides reliable and cost-effective international c
         const startAutoPlay = () => {
           stopAutoPlay();
           if (prefersReducedMotion || document.hidden || carousel.matches(':hover') || carousel.contains(document.activeElement)) return;
-          slideTimer = window.setInterval(() => showSlide(currentSlide + 1), 6000);
+          slideTimer = window.setInterval(() => showSlide(currentSlide + 1), 4000);
         };
 
         slideButtons.forEach((button, index) => {

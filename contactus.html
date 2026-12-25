@@ -7,6 +7,7 @@
     <meta name="description" content="Contact DVK International for freight, logistics, and supply chain support.">
     <title>Contact Us | DVK International Logistics</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -36,7 +37,7 @@
 
     <main>
       <section class="aboutus-hero contactus-hero">
-        <div class="container">
+        <div class="container" data-aos="fade-up">
           <p class="breadcrumb"><a href="./index.html">Home</a><span>/</span> Contact us</p>
           <h1>Let’s Discuss Your Next Shipment</h1>
           <p>Our logistics experts are here to help you plan, manage and track your shipments with reliable and efficient logistics solutions worldwide.</p>
@@ -45,48 +46,50 @@
 
       <section class="contactus-section section-dark" id="contact-form">
         <div class="container">
-          <div class="contactus-heading">
+          <div class="contactus-heading" data-aos="fade-up">
             <p class="eyebrow">GET IN TOUCH</p>
             <h2>How Can We Assist You?</h2>
             <p>Share your shipping requirements with us, and our team will work with you to provide the most suitable logistics solutions tailored to your business needs.</p>
           </div>
 
           <div class="contactus-layout">
-            <form class="contactus-form" action="mailto:info.bom@dvklogistics.com" method="post" enctype="text/plain">
+            <form class="contactus-form" action="./send-mail.php" method="post" data-mail-form data-aos="fade-right">
+              <input type="hidden" name="form_type" value="contact">
               <div class="contactus-form-fields">
                 <label>
                   <span>Full Name</span>
-                  <input type="text" name="Name" autocomplete="name" placeholder="Enter your name" required>
+                  <input type="text" name="name" autocomplete="name" maxlength="120" placeholder="Enter your name" required>
                 </label>
                 <label>
                   <span>Business Email Address</span>
-                  <input type="email" name="Email" autocomplete="email" placeholder="you@company.com" required>
+                  <input type="email" name="email" autocomplete="email" maxlength="254" placeholder="you@company.com" required>
                 </label>
                 <label>
                   <span>Contact number</span>
-                  <input type="tel" name="Phone" autocomplete="tel" placeholder="+964 ..." required>
+                  <input type="tel" name="phone" autocomplete="tel" maxlength="40" placeholder="+964 ..." required>
                 </label>
                 <label>
                   <span>Service</span>
-                  <select name="Service" required>
+                  <select name="service" required>
                     <option value="">Select a service</option>
-                    <option>Road freight</option>
-                    <option>Air freight</option>
-                    <option>Ocean freight</option>
-                    <option>Warehousing</option>
-                    <option>Other logistics support</option>
+                    <option value="Road freight">Road freight</option>
+                    <option value="Air freight">Air freight</option>
+                    <option value="Ocean freight">Ocean freight</option>
+                    <option value="Warehousing">Warehousing</option>
+                    <option value="Other logistics support">Other logistics support</option>
                   </select>
                 </label>
                 <label class="contactus-message">
                   <span>How can we help?</span>
-                  <textarea name="Message" rows="5" placeholder="Share a few details about your shipment..." required></textarea>
+                  <textarea name="message" rows="5" maxlength="5000" placeholder="Share a few details about your shipment..." required></textarea>
                 </label>
               </div>
-              <p class="contactus-form-note">Submitting opens your email app with your message addressed to our team.</p>
+              <p class="contactus-form-note">Your message will be emailed to our team.</p>
+              <p class="form-feedback" data-form-status aria-live="polite"></p>
               <button class="button button-primary" type="submit">Send message <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
             </form>
 
-            <aside class="contactus-details" aria-label="Contact details">
+            <aside class="contactus-details" aria-label="Contact details" data-aos="fade-left">
               <p class="eyebrow">Contact details</p>
               <h2>We’re here to help move your business forward.</h2>
               <p class="contactus-details-intro">Our team is ready to assist you with international freight forwarding, shipment planning, logistics solutions, and customer support. Get in touch with us for reliable and efficient service.</p>
@@ -151,7 +154,11 @@
       </div>
     </footer>
 
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./assets/js/form-status.js"></script>
     <script>
+      if (window.AOS) AOS.init();
+
       const menuToggle = document.querySelector('.nav-toggle');
       const mainNav = document.querySelector('.main-nav');
 
